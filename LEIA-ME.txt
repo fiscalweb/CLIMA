@@ -1,0 +1,18 @@
+NOVIX CLIMA — INSTRUÇÕES
+
+1. Extraia este arquivo ZIP.
+2. No seu repositório do GitHub, crie uma pasta chamada: clima
+3. Envie o arquivo index.html desta pasta Novix-Clima para dentro da pasta clima do repositório.
+4. Salve/registre as alterações (Commit).
+5. Depois que o GitHub Pages atualizar, acesse:
+   https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/clima/
+
+RECURSOS
+- Pesquisa de cidades do Brasil e do mundo.
+- Temperatura atual e sensação térmica.
+- Umidade, precipitação e velocidade do vento.
+- Previsão para 7 dias.
+- Layout adaptado para celular e computador.
+
+IMPORTANTE
+O site usa as APIs públicas da Open-Meteo para buscar localização e previsão. Precisa de conexão com a internet. Não precisa de chave de API para este uso. A disponibilidade e os termos do serviço dependem do provedor.
